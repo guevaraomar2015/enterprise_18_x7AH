@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="pos_restaurant_appointment.PosRestaurantAppointmentBookingGanttController" t-inherit="web_gantt.GanttController" t-inherit-mode="primary">
+        <xpath expr="//t[@t-set-slot='layout-actions']/SearchBar" position="attributes">
+            <attribute name="autofocus">this.autofocus</attribute>
+        </xpath>
+    </t>
+
+</templates>

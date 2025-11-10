@@ -1,0 +1,59 @@
+# Ignorar compilaciones y caché
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Ignorar carpetas específicas de Odoo
+*.egg-info/
+.odoo/
+.local/
+.vscode/
+.idea/
+
+# Ignorar bases de datos y archivos de configuración locales
+*.db
+*.sql
+*.sqlite3
+*.log
+*.bak
+*.swp
+config/*
+config/*.conf
+.env
+
+# Ignorar archivos generados automáticamente por Odoo
+*.zip
+*.pot
+*.po~
+*.pkl
+*.~undo-tree~
+*.iml
+*.pki
+
+# Ignorar entornos virtuales
+venv/
+.env/
+env/
+
+# Ignorar carpetas de módulos personalizados no relevantes
+*/node_modules/
+*/bower_components/
+*/dist/
+*/build/
+*/static/lib/
+*/static/src/node_modules/
+
+# Ignorar IDEs y configuraciones de sistemas operativos
+.DS_Store
+Thumbs.db
+*.orig
+
+# Ignorar dependencias generadas por npm/yarn
+package-lock.json
+yarn.lock
+
+# Ignorar carpetas temporales
+temp/
+tmp/
